@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="off">
+    <Appenders>
+        <Console name="STDOUT" target="SYSTEM_OUT">
+            <PatternLayout pattern="%m%n"/>
+        </Console>
+    </Appenders>
+    
+    <Loggers>
+        <Logger name="org.hibernate" level="off" />
+        <Logger name="org.hibernate.engine" level="off" />
+        <Logger name="org.hibernate.engine.transaction" level="off" />
+        <Logger name="org.hibernate.engine.jdbc" level="off" />
+        <Logger name="org.hibernate.engine.jdbc.internal" level="off" />
+        <Logger name="org.h2" level="off" />
+        
+        <Root level="off">
+            <AppenderRef ref="STDOUT"/>
+        </Root>
+    </Loggers>
+</Configuration>
